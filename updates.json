@@ -1,8 +1,8 @@
 {
   "app": {
-    "versionCode": 54,
-    "versionName": "0.52",
-    "sha256": "3ac013b3cd83b6b35017ca43dd347308a1d178be3f5378277292c333c8d5e11c"
+    "versionCode": 55,
+    "versionName": "0.53",
+    "sha256": "237e7a28b9ca2f592c722975d8f1ba1e88ae628c5b2eb22d42b7af3d42b48030"
   },
   "intelligence": {
     "versionCode": 3,
