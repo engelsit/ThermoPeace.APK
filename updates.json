@@ -1,0 +1,12 @@
+{
+  "app": {
+    "versionCode": 54,
+    "versionName": "0.52",
+    "sha256": "3ac013b3cd83b6b35017ca43dd347308a1d178be3f5378277292c333c8d5e11c"
+  },
+  "intelligence": {
+    "versionCode": 2,
+    "versionName": "0.2",
+    "sha256": "297d7dd17bd82a7d81e9ff72febe6f6470119d25287d60a04f4fed5d953b9076"
+  }
+}
