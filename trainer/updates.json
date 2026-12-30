@@ -1,8 +1,8 @@
 {
   "package": "studio.dikey.thermolog.trainer",
-  "versionCode": 2,
-  "versionName": "0.2",
+  "versionCode": 3,
+  "versionName": "0.3",
   "size": 53742,
-  "sha256": "05748bfa1e91c192eaeda5b0d6385c1e1f0d198e0d3e38ed7592b70aab4129eb",
-  "apk": "https://raw.githubusercontent.com/engelsit/ThermoPeace.APK/main/trainer/ThermoPeace-Trainer-0.2.apk"
+  "sha256": "bda8b00b9456a372b9d4b65d4d7888496f9fcfd8c268a72a4d1e8fb438fda8cc",
+  "apk": "https://raw.githubusercontent.com/engelsit/ThermoPeace.APK/main/trainer/ThermoPeace-Trainer-0.3.apk"
 }
