@@ -1,8 +1,8 @@
 {
   "package": "studio.dikey.thermolog.graphlab",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "size": 2937322,
-  "sha256": "425c9d2711b6a796457f71543f33a1cfc447e4d9b127119b3e5e9feaed473ef3",
-  "apk": "https://raw.githubusercontent.com/engelsit/ThermoPeace.APK/main/graphlab/ThermoPeace-GraphLab-1.0.apk"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "size": 2965994,
+  "sha256": "5997528b29b427f745b5f0eb8d4fb94bf4cca3b89c43c57cb580b9ea44281ba1",
+  "apk": "https://raw.githubusercontent.com/engelsit/ThermoPeace.APK/main/graphlab/ThermoPeace-GraphLab-1.1.apk"
 }
